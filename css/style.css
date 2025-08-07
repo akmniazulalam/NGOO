@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+.container {
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+#topBar {
+  background: #ff7000;
+}
+.flex {
+  display: flex;
+  align-items: center;
+}
+.one {
+  justify-content: space-between;
+}
+.topText {
+  font-family: "Roboto", sans-serif;
+  font-style: italic;
+  font-size: 18px;
+  color: white;
+}
+.icons {
+  display: flex;
+}
+.icon {
+  height: 55px;
+  width: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.4s ease-in-out;
+}
+.icon i {
+  color: white;
+  font-size: 24px;
+}
+.icon:hover {
+  background: #333;
+}
+
+#middleBar {
+  padding: 23px 0;
+}
+.gap {
+  gap: 41px;
+}
+.email {
+  height: 49px;
+  width: 49px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ff7000;
+  font-size: 27px;
+  background: #f8f8f8;
+}
+.gapTwo {
+  gap: 15px;
+}
+.emailTexts h5 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: black;
+  padding-bottom: 8px;
+}
+.emailTexts p {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  color: #bababa;
+}
+.donate {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  background: #ff7000;
+  padding: 15px 20px;
+  border-radius: 5px;
+}
+#menus {
+  padding: 17px 0;
+  background: #333;
+}
+.plus {
+  color: #ff7000;
+  font-size: 8px;
+  padding-left: 15px;
+}
+.menu li a {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+}
+.gapThree {
+  gap: 55px;
+}
+#responsiveMenus {
+  display: none;
+}
+.bars {
+  display: none;
+}
+.text-end {
+  text-align: -webkit-right;
+}
+#banner{
+    padding-top: 288px;
+    padding-bottom: 323px;
+    background: url("../images/home01.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+#banner h1{
+    font-family: "Lora", serif;
+    font-weight: 700;
+    font-size: 54px;
+    color: white;
+    width: 535px;
+}
+#banner p{
+    font-family: "Roboto", serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #666666;
+    width: 497px;
+    padding-top: 22px;
+    padding-bottom: 50px;
+}
+#banner h1 span{
+    color: #ff7000;
+}
+.left{
+    position: absolute;
+    top: 50%;
+    left: 1.5%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #333;
+    color: white;
+    font-size: 23px;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+}
+.left:hover{
+    background: #ff7000;
+}
+.right{
+    position: absolute;
+    top: 50%;
+    right: 1.5%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #333;
+    color: white;
+    font-size: 23px;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+}
+.right:hover{
+    background: #ff7000;
+}
