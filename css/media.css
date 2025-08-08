@@ -64,6 +64,16 @@
     height: 40px;
     font-size: 18px;
   }
+  #cause {
+    padding-top: 70px;
+    padding-bottom: 75px;
+  }
+  .boxes {
+    display: block;
+}
+.box{
+  margin-bottom: 30px;
+}
 }
 
 @media (min-width: 540px) and (max-width: 767px) {
@@ -119,6 +129,32 @@
     margin: 0 auto;
     width: 387px;
   }
+  #cause {
+    padding-top: 90px;
+    padding-bottom: 95px;
+  }
+  .textsPart h4 {
+    font-size: 18px;
+    width: 100%;
+}
+.textsPart p {
+    font-size: 14px;
+    line-height: 20px;
+}
+.boxes {
+    gap: 13px;
+}
+.textsPart {
+    padding: 17px 16px 30px;
+}
+.textsFlex {
+    display: block;
+    align-items: baseline;
+}
+.eduPp {
+    text-align: end;
+    padding-top: 20px;
+}
 }
 @media (min-width: 768px) and (max-width: 991px) {
   .container {
@@ -162,14 +198,21 @@
   #banner p {
     margin: 0 auto;
   }
+  #cause {
+    padding-top: 110px;
+    padding-bottom: 115px;
+  }
 }
 
-
 @media (min-width: 992px) and (max-width: 1199px) {
-    .container{
-        max-width: 950px;
-    }
-    .bannerTexts{
-        padding-left: 100px;
-    }
+  .container {
+    max-width: 950px;
+  }
+  .bannerTexts {
+    padding-left: 100px;
+  }
+  #cause {
+    padding-top: 120px;
+    padding-bottom: 125px;
+  }
 }

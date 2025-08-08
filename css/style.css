@@ -121,71 +121,250 @@ ol {
 .text-end {
   text-align: -webkit-right;
 }
-#banner{
-    padding-top: 288px;
-    padding-bottom: 323px;
-    background: url("../images/home01.jpg");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    position: relative;
+#banner {
+  padding-top: 288px;
+  padding-bottom: 323px;
+  background: url("../images/home01.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
 }
-#banner h1{
-    font-family: "Lora", serif;
-    font-weight: 700;
-    font-size: 54px;
-    color: white;
-    width: 535px;
+#banner h1 {
+  font-family: "Lora", serif;
+  font-weight: 700;
+  font-size: 54px;
+  color: white;
+  width: 535px;
 }
-#banner p{
-    font-family: "Roboto", serif;
-    font-weight: 400;
-    font-size: 16px;
-    color: #666666;
-    width: 497px;
-    padding-top: 22px;
-    padding-bottom: 50px;
+#banner p {
+  font-family: "Roboto", serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #666666;
+  width: 497px;
+  padding-top: 22px;
+  padding-bottom: 50px;
 }
-#banner h1 span{
-    color: #ff7000;
+#banner h1 span {
+  color: #ff7000;
 }
-.left{
-    position: absolute;
-    top: 50%;
-    left: 1.5%;
-    transform: translateY(-50%);
-    width: 50px;
-    height: 50px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 50%;
-    background: #333;
-    color: white;
-    font-size: 23px;
-    transition: all .3s ease-in-out;
-    cursor: pointer;
+.left {
+  position: absolute;
+  top: 50%;
+  left: 1.5%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #333;
+  color: white;
+  font-size: 23px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
 }
-.left:hover{
-    background: #ff7000;
+.left:hover {
+  background: #ff7000;
 }
-.right{
-    position: absolute;
-    top: 50%;
-    right: 1.5%;
-    transform: translateY(-50%);
-    width: 50px;
-    height: 50px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 50%;
-    background: #333;
-    color: white;
-    font-size: 23px;
-    transition: all .3s ease-in-out;
-    cursor: pointer;
+.right {
+  position: absolute;
+  top: 50%;
+  right: 1.5%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #333;
+  color: white;
+  font-size: 23px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
 }
-.right:hover{
-    background: #ff7000;
+.right:hover {
+  background: #ff7000;
+}
+
+#cause {
+  padding-top: 126px;
+  padding-bottom: 133px;
+}
+.text-center {
+  text-align: center;
+}
+.need {
+  font-family: "Lora", serif;
+  font-weight: 700;
+  font-size: 54px;
+  background: linear-gradient(to right, #333, #ff7000);
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  -webkit-background-clip: text;
+  position: relative;
+  padding-bottom: 30px;
+}
+.need::after {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  content: "";
+  width: 100px;
+  height: 3px;
+  background: #ff7000;
+}
+.excepteur {
+  font-family: "Roboto", serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #666666;
+  padding-top: 35px;
+}
+.boxes {
+  padding-top: 95px;
+  padding-bottom: 84px;
+  display: grid;
+  grid-template-columns: 32% 32% 32%;
+  gap: 25px;
+  text-align: left;
+}
+.boxImg {
+  width: fit-content;
+  width: 100%;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+.box {
+  border-radius: 5px;
+  background: #f8f8f8;
+  transition: all 0.4s ease-in-out;
+}
+
+.box:hover {
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+}
+.textsPart {
+  padding: 32px 32px 47px;
+}
+.textsPart h4 {
+  font-family: "Lora", serif;
+  font-weight: 700;
+  font-size: 21px;
+  color: black;
+  width: 96%;
+}
+.textsPart p {
+  font-family: "Roboto", serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #666666;
+  line-height: 24px;
+  padding-top: 15px;
+  padding-bottom: 30px;
+}
+.education {
+  font-family: "Lora", serif;
+  font-weight: 700;
+  font-size: 21px;
+  color: #ff7000;
+}
+.eduP {
+  font-family: "Roboto", serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #666666;
+  padding-left: 10px;
+}
+.eduPp {
+  font-family: "Roboto", serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #666666;
+  margin-left: auto;
+}
+.textsFlex {
+  display: flex;
+  align-items: baseline;
+}
+.progressBar {
+  height: 6px;
+  width: 100%;
+  background: #999;
+  border-radius: 4px;
+}
+.eighty {
+  margin-top: 10px;
+  width: 80%;
+  height: 6px;
+  border-radius: 4px;
+  background: #ff7000;
+  z-index: 3;
+}
+.allCause {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+  background: #ff7000;
+  padding: 15px 28px;
+  border-radius: 5px;
+}
+
+#middleBar .flex.one {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* sticky header হলে middleBar fixed হবে */
+.sticky-header #middleBar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  z-index: 1000;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* extra content hide করো scroll এ */
+.sticky-header .emailButton {
+  display: none;
+}
+
+/* এখন menu থাকবে middleBar এর flex container এর মধ্যে, তাই তাকে inline-flex করো */
+#middleBar .menu {
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li a {
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* scroll আগে menu আবার #menus এ আছে, সেখানে full width এ থাকবে */
+#menus {
+  padding: 17px 0;
+  background: #333;
+}
+#menus .menu {
+  display: flex;
+  gap: 55px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#menus .menu li a {
+  color: white;
 }
